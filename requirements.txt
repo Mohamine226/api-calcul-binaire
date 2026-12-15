@@ -1,0 +1,12 @@
+
+fastapi[standard]
+pydantic
+pydantic-settings
+uvicorn
+httpx
+pytest
+python-dotenv
+orjson
+rich
+requests
+ruff
