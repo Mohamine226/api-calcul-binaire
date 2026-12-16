@@ -1,3 +1,4 @@
+# Mohamine GNAMBRE
 def virgule_bit(N):
     bit = 0
     p = 1
@@ -197,6 +198,11 @@ def multiplication_bit(M, N):
     return bit
 
 def division_bit(M, N):
+    if N == 0:
+        return "Division par zéro impossible"
+    elif M == 0:
+        return 0
     M = bit_entier(M) / bit_entier(N)
     bit = nombre_bit(M)
     return bit
+# Mohamine GNAMBRE

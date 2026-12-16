@@ -1,6 +1,12 @@
 
 from pydantic import BaseModel
 
+# Mohamine GNAMBRE
+class ConversionIn(BaseModel):
+    nombre: float
+
+class ConversionOut(ConversionIn):
+    resultat: float
 
 class ConvertionIn(BaseModel):
     nombre: float
@@ -9,11 +15,12 @@ class ConvertionIn(BaseModel):
 class ConvertionOut(ConvertionIn):
     resultat: float
 
-class AddIn(BaseModel):
+class CalculIn(BaseModel):
     nombre1: float
     nombre2: float
-    carracter: str
 
 
-class AddOut(AddIn):
+class CalculOut(CalculIn):
     resultat: float
+
+# Mohamine GNAMBRE
